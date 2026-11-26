@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#203a32">
+  <title>卡片图谱 · Co-Growth 训练工作台</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <aside class="rail">
+    <div class="brand"><img src="/mark.svg" alt="" width="37" height="37"><div><b>Co-Growth</b><span>训练工作台</span></div></div>
+    <div class="rail-label">研究工作区</div>
+    <nav aria-label="工作区导航">
+      <button data-view="graph" class="nav-item active"><i data-icon="graph"></i><span>卡片图谱</span></button>
+      <button data-view="library" class="nav-item"><i data-icon="library"></i><span>语料库</span></button>
+      <button data-view="train" class="nav-item"><i data-icon="cpu"></i><span>模型训练</span></button>
+      <button data-view="evaluate" class="nav-item"><i data-icon="chart"></i><span>评估结果</span></button>
+    </nav>
+    <div class="rail-foot"><i data-icon="server"></i><div><strong>本地工作台</strong><span>CPU · 单线程训练</span></div></div>
+  </aside>
+  <div class="shell">
+    <header class="crumbs"><span class="crumb-icon" data-icon="layers"></span><span>训练实验室</span><span class="slash">/</span><strong id="crumb">卡片图谱</strong><span class="connection" id="connection"><b></b>连接中</span></header>
+    <main id="main" tabindex="-1"><p class="empty">正在读取语料…</p></main>
+  </div>
+  <dialog id="dialog"><form id="dialog-form"><div class="modal-head"><h2 id="modal-title"></h2><button type="button" data-act="close-modal" class="icon-button" aria-label="关闭" data-icon="close"></button></div><div class="modal-body" id="modal-body"></div><p class="form-error" id="modal-error" role="alert"></p><div class="modal-foot"><button type="button" class="button" data-act="close-modal" id="modal-cancel">取消</button><button type="submit" class="button primary" id="modal-submit">确认</button></div></form></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

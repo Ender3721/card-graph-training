@@ -1,0 +1,82 @@
+{
+  "source": {
+    "id": "tables",
+    "family": "table-import",
+    "split": "test",
+    "text": "提交数据表前，核对预览中的有效记录数与源表是否一致。\n两边的有效记录数一致后才确认提交。\n如果预览记录数少于源表，先检查源表中有没有整行空白。\n移除空白行后重新预览。\n为这次导入保留源表版本号。",
+    "units": [
+      {
+        "start": 0,
+        "end": 26,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 27,
+        "end": 44,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 45,
+        "end": 71,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 72,
+        "end": 83,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 84,
+        "end": 97,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      }
+    ]
+  },
+  "source_hash": "15cc575707cd0b7533c2a550ec64608b280189100f3e3ff2aa44cda721e02a5d",
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "start": 1,
+        "end": 2
+      },
+      {
+        "id": "n2",
+        "start": 3,
+        "end": 4
+      },
+      {
+        "id": "n3",
+        "start": 5,
+        "end": 5
+      }
+    ],
+    "edges": [
+      {
+        "from": "n2",
+        "to": "n1",
+        "type": "排错",
+        "description": "预览记录数偏少时先排查空白行。",
+        "evidence": [
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "reviewer": "合成示例标注",
+    "digest": "3ce67f41cbbbb2a2ccbe7d99c2cbe8192cbdb1689864d9310ce1fa0836541b7b"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "audio-1",
+    "split": "dev",
+    "question": "同姓受访者如何区分？",
+    "evidence_sets": [
+      [
+        "audio#3"
+      ]
+    ]
+  },
+  {
+    "id": "table-check",
+    "split": "test",
+    "question": "提交数据表前核对什么，预览数量比源表少时先排查什么？",
+    "evidence_sets": [
+      [
+        "tables#1",
+        "tables#3"
+      ],
+      [
+        "tables#2",
+        "tables#3"
+      ]
+    ]
+  },
+  {
+    "id": "archive-rule",
+    "split": "test",
+    "question": "封存多久转入长期架位，转架时保留什么？",
+    "evidence_sets": [
+      [
+        "archive#2",
+        "archive#3"
+      ]
+    ]
+  },
+  {
+    "id": "missing",
+    "split": "test",
+    "question": "档案室每次导入的收费标准是什么？",
+    "evidence_sets": []
+  }
+]

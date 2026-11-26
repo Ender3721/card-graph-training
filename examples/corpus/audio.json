@@ -1,0 +1,74 @@
+{
+  "source": {
+    "id": "audio",
+    "family": "audio-studio",
+    "split": "dev",
+    "text": "整理访谈稿时先标清说话人。\n保留受访者自行更正的内容。\n如果录音里有同姓受访者，使用全名区分。\n归档时保存录音日期。",
+    "units": [
+      {
+        "start": 0,
+        "end": 13,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 14,
+        "end": 27,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 28,
+        "end": 47,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      }
+    ]
+  },
+  "source_hash": "97741fb622422ebf63efbdbeec82ce302b8e338e1399f6046e154ecb93ef8b36",
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "start": 1,
+        "end": 2
+      },
+      {
+        "id": "n2",
+        "start": 3,
+        "end": 3
+      },
+      {
+        "id": "n3",
+        "start": 4,
+        "end": 4
+      }
+    ],
+    "edges": [
+      {
+        "from": "n2",
+        "to": "n1",
+        "type": "排错",
+        "description": "同姓受访者用全名区分。",
+        "evidence": [
+          3
+        ]
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "reviewer": "合成示例标注",
+    "digest": "e09bda4d1e8204968d9143124401fee253937f670e01293507861bd5eb79b12b"
+  }
+}

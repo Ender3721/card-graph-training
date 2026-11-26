@@ -1,0 +1,81 @@
+{
+  "source": {
+    "id": "stock",
+    "family": "warehouse",
+    "split": "train",
+    "text": "盘点前先核对库位编号。\n编号清单与货架相符后开始清点。\n如果同一编号出现两次，先对照货架逐项排查。\n排查结束后重新核对数量。\n交接时另存本次盘点的日期。",
+    "units": [
+      {
+        "start": 0,
+        "end": 11,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 12,
+        "end": 27,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 28,
+        "end": 49,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 50,
+        "end": 62,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 63,
+        "end": 76,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      }
+    ]
+  },
+  "source_hash": "bee8f1572225c53145bf55d3095bc9ffb54fd5818a34fb6ef1c5bf55dfd8938f",
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "start": 1,
+        "end": 2
+      },
+      {
+        "id": "n2",
+        "start": 3,
+        "end": 4
+      },
+      {
+        "id": "n3",
+        "start": 5,
+        "end": 5
+      }
+    ],
+    "edges": [
+      {
+        "from": "n2",
+        "to": "n1",
+        "type": "排错",
+        "description": "发现重复编号时先对照货架排查。",
+        "evidence": [
+          3
+        ]
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "reviewer": "合成示例标注",
+    "digest": "9e18d322f726de44b7405ba4c297394e640e0a90b0a34e8c18ac76adb37f6581"
+  }
+}

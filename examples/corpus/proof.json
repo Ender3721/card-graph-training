@@ -1,0 +1,81 @@
+{
+  "source": {
+    "id": "proof",
+    "family": "print-shop",
+    "split": "train",
+    "text": "校样时先核对版面中的图号。\n如果两张图重复使用一个编号，应按出场顺序重新编号。\n修改后重新核对图注。\n归档前先取得作者签字。\n收到签字后制作交付包。",
+    "units": [
+      {
+        "start": 0,
+        "end": 13,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 14,
+        "end": 39,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 51,
+        "end": 62,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 63,
+        "end": 74,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      }
+    ]
+  },
+  "source_hash": "a6bb08135b2b5d02484bd89c2f4145ca2115778474e620fe2d877c2067f0c6fb",
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "start": 1,
+        "end": 1
+      },
+      {
+        "id": "n2",
+        "start": 2,
+        "end": 3
+      },
+      {
+        "id": "n3",
+        "start": 4,
+        "end": 5
+      }
+    ],
+    "edges": [
+      {
+        "from": "n2",
+        "to": "n1",
+        "type": "排错",
+        "description": "说明如何处理重复图号。",
+        "evidence": [
+          2
+        ]
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "reviewer": "合成示例标注",
+    "digest": "f11ea9961f2de803e0240df8af54268d008056b38209a8d1412fbea8c1c8e644"
+  }
+}

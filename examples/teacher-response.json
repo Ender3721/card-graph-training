@@ -1,0 +1,29 @@
+{
+  "source_hash": "236afeaab15192cc58de48086b57370b245257375ef4db6332abea4a648863c7",
+  "graph": {
+    "nodes": [
+      {
+        "id": "A",
+        "start": 1,
+        "end": 2
+      },
+      {
+        "id": "B",
+        "start": 3,
+        "end": 4
+      }
+    ],
+    "edges": [
+      {
+        "from": "B",
+        "to": "A",
+        "type": "排错",
+        "description": "预览缺号时回到源表核对标签清单，补齐后再次预览。",
+        "evidence": [
+          3,
+          4
+        ]
+      }
+    ]
+  }
+}

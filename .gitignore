@@ -1,0 +1,15 @@
+/.venv/
+/.cache/
+/runs/
+/private/
+/.env
+/.env.*
+/teacher_api.py
+/*.doc
+/*.docx
+/*.pdf
+__pycache__/
+*.py[cod]
+*.cgm
+*.onnx
+*.pt

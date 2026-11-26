@@ -1,0 +1,83 @@
+{
+  "source": {
+    "id": "photos",
+    "family": "photo-catalog",
+    "split": "train",
+    "text": "建立照片目录时保存拍摄日期与地点。\n只有室内布景照片可以省略地点。\n为室内布景照片保留布景名称。\n如果日期缺失，先向拍摄者核对原始记录。",
+    "units": [
+      {
+        "start": 0,
+        "end": 17,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 18,
+        "end": 33,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 34,
+        "end": 48,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 49,
+        "end": 68,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      }
+    ]
+  },
+  "source_hash": "7c5e5392f168614c8ceaa1ec9d0d7b858552432b98cb1dd186a5ec5fc3b04491",
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "start": 1,
+        "end": 1
+      },
+      {
+        "id": "n2",
+        "start": 2,
+        "end": 3
+      },
+      {
+        "id": "n3",
+        "start": 4,
+        "end": 4
+      }
+    ],
+    "edges": [
+      {
+        "from": "n2",
+        "to": "n1",
+        "type": "限定",
+        "description": "室内布景照片可以省略地点。",
+        "evidence": [
+          2
+        ]
+      },
+      {
+        "from": "n3",
+        "to": "n1",
+        "type": "排错",
+        "description": "缺失拍摄日期时核对原始记录。",
+        "evidence": [
+          4
+        ]
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "reviewer": "合成示例标注",
+    "digest": "73a19a61d330ed015bbac231221395d4675e2c0586f37a2b0876da939deca3bb"
+  }
+}

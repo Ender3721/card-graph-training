@@ -1,0 +1,97 @@
+{
+  "source": {
+    "id": "labels",
+    "family": "asset-inventory",
+    "split": "train",
+    "text": "标签清单使用设备出厂编号。\n保留开头的零以便回查纸质档案。\n如果纸质编号与电子清单不一致，先按设备铭牌纠正。\n重新预览修改后的清单。\n只有室外设备需要附上耐候等级。\n耐候等级从设备铭牌读取。",
+    "units": [
+      {
+        "start": 0,
+        "end": 13,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 14,
+        "end": 29,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 30,
+        "end": 54,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 55,
+        "end": 66,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 67,
+        "end": 82,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 83,
+        "end": 95,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      }
+    ]
+  },
+  "source_hash": "11bc4daac6d87ddb314e0e02ab3aa365387b3de7b1ae76e0a0ae16a0543b882c",
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "start": 1,
+        "end": 2
+      },
+      {
+        "id": "n2",
+        "start": 3,
+        "end": 4
+      },
+      {
+        "id": "n3",
+        "start": 5,
+        "end": 6
+      }
+    ],
+    "edges": [
+      {
+        "from": "n2",
+        "to": "n1",
+        "type": "排错",
+        "description": "纸质与电子编号不符时依据铭牌纠正。",
+        "evidence": [
+          3
+        ]
+      },
+      {
+        "from": "n3",
+        "to": "n1",
+        "type": "限定",
+        "description": "室外设备的标签清单还需记录耐候等级。",
+        "evidence": [
+          5
+        ]
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "reviewer": "合成示例标注",
+    "digest": "9a66dd0f8919edfa071f60ad46f0832f8e010b4f88fbc470efeaa434950e07cf"
+  }
+}

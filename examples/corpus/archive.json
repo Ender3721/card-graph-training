@@ -1,0 +1,83 @@
+{
+  "source": {
+    "id": "archive",
+    "family": "paper-archive",
+    "split": "test",
+    "text": "登记纸质档案时，为盒内每份资料写上卷号。\n只有封存满一年的卷宗需要转入长期架位。\n转架时保留原卷号。\n如果架位标签脱落，先凭卷号查原始登记簿。",
+    "units": [
+      {
+        "start": 0,
+        "end": 20,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 21,
+        "end": 40,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 41,
+        "end": 50,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      },
+      {
+        "start": 51,
+        "end": 71,
+        "kind": "paragraph",
+        "section": "",
+        "refs": []
+      }
+    ]
+  },
+  "source_hash": "646692c250dc43c38afdc554a54c12cf80eabff6ec0167e62050d1db17404a36",
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "start": 1,
+        "end": 1
+      },
+      {
+        "id": "n2",
+        "start": 2,
+        "end": 3
+      },
+      {
+        "id": "n3",
+        "start": 4,
+        "end": 4
+      }
+    ],
+    "edges": [
+      {
+        "from": "n2",
+        "to": "n1",
+        "type": "限定",
+        "description": "封存满一年才转入长期架位。",
+        "evidence": [
+          2
+        ]
+      },
+      {
+        "from": "n3",
+        "to": "n1",
+        "type": "排错",
+        "description": "标签脱落时依据卷号查原登记簿。",
+        "evidence": [
+          4
+        ]
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "reviewer": "合成示例标注",
+    "digest": "33d7819fa03046395b2d7d1519dc50c3060f6e888da59d825fca25916e2d1f7a"
+  }
+}
